@@ -146,6 +146,7 @@ flowchart TD
 | 專案名稱 | GitHub Stars | 核心亮點 | 實戰點評 |
 | :--- | :--- | :--- | :--- |
 | **[HyperFrames](https://github.com/heygen-com/hyperframes)** <br>`heygen-com/hyperframes` | 🚀 **HeyGen 官方出品** | • **Write HTML. Render video.** Agent 原生架構。<br>• 任何 Coding Agent 都會寫 HTML/CSS，同一輸入每次產出完全一致。<br>• 完美統一品牌規範、Logo 位置與精確文字排版。 | 👑 **產品與數據影片首選**：製作產品更新、動態數據片、個人化 outreach 的預設引擎。 |
+| **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** <br>`Orkas-AI/Orkas-VideoStudio` | 🤖 `TypeScript` `CLI` `MCP` ⭐ 491 | • 本地優先，讓 coding agent 以可編輯的 `plan.json` 編排、剪輯、生成並自動成片。<br>• 零 Key 主幹可從原始碼安裝；生成能力使用自有 Provider Key。 | 🎯 **可審核 Agent 產線**：CLI、MCP 與技能包共用同一套時間線和驗收流程。 |
 | **[Remotion](https://github.com/remotion-dev/remotion)** <br>`remotion-dev/remotion` | ⭐ **~25,300+** | • 使用 **React + TypeScript** 透過代碼構建動態視頻的行業標準。<br>• 支援 GPU 硬體加速與 AWS Lambda Serverless 批次渲染。<br>• 提供龐大的生態系與官方 [remotion-dev/skills](https://github.com/remotion-dev/skills)。 | 🏆 **現代影音工程基石**：動態複雜度高，最適合精品 Motion Graphics 與雲端批次生成。 |
 | **[diffusionstudio/core](https://github.com/diffusionstudio/core)** <br>`diffusionstudio/core` | ⭐ **~5.5k+** | • 瀏覽器原生、高效能 WebCodecs + Canvas2D 宣告式影音合成引擎 (TypeScript)。<br>• 具備分層時間軸、關鍵幀插值、靜音切除與富文本排版。 | ⚡ **Web 影音原生引擎**：免本機重型依賴，打造瀏覽器端輕量影音編輯體驗。 |
 | **[pixel2motion](https://github.com/nolangz/pixel2motion)** <br>`nolangz/pixel2motion` | ⭐ **~2.4k+** | • 將靜態點陣圖 Logo 自動轉化為高畫質流暢 SVG 向量動畫的 Agent Skill。<br>• 輸出可交互 HTML 預覽、透明通道視頻與動態 QA 報告。 | ✨ **標誌動效首選**：商業片頭、片尾與 UI 動態圖標快速封裝神器。 |
