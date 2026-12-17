@@ -378,6 +378,7 @@ flowchart TD
 - **[erduo-broll-loop-engineering](https://github.com/erduo1998-cell/erduo-broll-loop-engineering)** - B-roll 無縫循環生成與動態補幀工程技能包。
 - **[ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase)** - 讓 Claude 快速上手 HTML5 Canvas 與 SVG 複雜動態的骨架技能包。
 - **[saas-motion-kit](https://github.com/tugrawork-creator/saas-motion-kit)** - SaaS 產品動態展示與 UI 介面交互錄屏轉動態演示專用技能包。
+- **[apple-like-demo](https://github.com/ParthJadhav/apple-like-demo)** - 讓編程代理以真實產品介面製作發表短片，用 TypeScript 編排畫面、Python 生成配樂，並在 macOS 上透過 Diffusion Studio 算圖。
 - **[haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill)** - ⭐ ~275 Stars。Claude Code 專用 Remotion 動態設計技能，內建 10 條動效法則與抽幀審核修復閉環（Never ship unverified）。
 - **[DojoCodingLabs/remotion-superpowers](https://github.com/DojoCodingLabs/remotion-superpowers)** - ⭐ ~130 Stars。Claude Code 完整 Remotion 影音製作外掛，內建 5 個 MCP 服務器與 13 條指令，打通語音、音樂、B-roll 與字幕。
 - **[idwts/Crayotter](https://github.com/idwts/Crayotter)** - ⭐ ~245 Stars。多模態大模型驅動的開源剪輯智能體，支援從文字需求到成片的端到端自動剪輯與排版。
